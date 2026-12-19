@@ -1,0 +1,3 @@
+case_id,dataset,file_path,cwe,classification,start_line,end_line,description,root_cause,justification,reviewer_1,reviewer_2
+SQL-01-V,synthetic,datasets/synthetic/cwe_089/vulnerable/sql_01.py,CWE-89,vulnerable,5,6,Unsafe SQL query construction,Direct string concatenation,Untrusted input becomes part of the SQL command,pending,pending
+SQL-01-C,synthetic,datasets/synthetic/cwe_089/corrected/sql_01.py,CWE-89,corrected,5,6,Parameterized SQL query,Target weakness removed,User input is bound as a separate parameter,pending,pending
