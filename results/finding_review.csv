@@ -1,0 +1,129 @@
+benchmark,tool,raw_index,case_id,path,start,end,rule,native_cwe,matched,reason,severity
+synthetic,bandit,1,S502-01-V,benchmark/synthetic/cwe_502/vulnerable/case_01.py,1,1,B403,502,no,"Import or partial executable-path alert, not the target weakness itself.",LOW
+synthetic,bandit,2,S502-01-V,benchmark/synthetic/cwe_502/vulnerable/case_01.py,4,4,B301,502,yes,Target region and equivalent security weakness.,MEDIUM
+synthetic,bandit,3,S502-02-V,benchmark/synthetic/cwe_502/vulnerable/case_02.py,1,1,B403,502,no,"Import or partial executable-path alert, not the target weakness itself.",LOW
+synthetic,bandit,4,S502-02-V,benchmark/synthetic/cwe_502/vulnerable/case_02.py,4,4,B301,502,yes,Target region and equivalent security weakness.,MEDIUM
+synthetic,bandit,5,S502-04-V,benchmark/synthetic/cwe_502/vulnerable/case_04.py,4,4,B506,20,yes,Target region and equivalent security weakness.,MEDIUM
+synthetic,bandit,6,S502-05-V,benchmark/synthetic/cwe_502/vulnerable/case_05.py,1,1,B403,502,no,"Import or partial executable-path alert, not the target weakness itself.",LOW
+synthetic,bandit,7,S502-05-V,benchmark/synthetic/cwe_502/vulnerable/case_05.py,4,4,B301,502,yes,Target region and equivalent security weakness.,MEDIUM
+synthetic,bandit,8,S78-01-C,benchmark/synthetic/cwe_78/corrected/case_01.py,1,1,B404,78,no,"Import or partial executable-path alert, not the target weakness itself.",LOW
+synthetic,bandit,9,S78-01-C,benchmark/synthetic/cwe_78/corrected/case_01.py,4,4,B607,78,no,"Import or partial executable-path alert, not the target weakness itself.",LOW
+synthetic,bandit,10,S78-01-C,benchmark/synthetic/cwe_78/corrected/case_01.py,4,4,B603,78,yes,Target operation and equivalent weakness (review alert).,LOW
+synthetic,bandit,11,S78-02-C,benchmark/synthetic/cwe_78/corrected/case_02.py,1,1,B404,78,no,"Import or partial executable-path alert, not the target weakness itself.",LOW
+synthetic,bandit,12,S78-02-C,benchmark/synthetic/cwe_78/corrected/case_02.py,4,4,B607,78,no,"Import or partial executable-path alert, not the target weakness itself.",LOW
+synthetic,bandit,13,S78-02-C,benchmark/synthetic/cwe_78/corrected/case_02.py,4,4,B603,78,yes,Target operation and equivalent weakness (review alert).,LOW
+synthetic,bandit,14,S78-03-C,benchmark/synthetic/cwe_78/corrected/case_03.py,1,1,B404,78,no,"Import or partial executable-path alert, not the target weakness itself.",LOW
+synthetic,bandit,15,S78-03-C,benchmark/synthetic/cwe_78/corrected/case_03.py,4,4,B607,78,no,"Import or partial executable-path alert, not the target weakness itself.",LOW
+synthetic,bandit,16,S78-03-C,benchmark/synthetic/cwe_78/corrected/case_03.py,4,4,B603,78,yes,Target operation and equivalent weakness (review alert).,LOW
+synthetic,bandit,17,S78-04-C,benchmark/synthetic/cwe_78/corrected/case_04.py,1,1,B404,78,no,"Import or partial executable-path alert, not the target weakness itself.",LOW
+synthetic,bandit,18,S78-04-C,benchmark/synthetic/cwe_78/corrected/case_04.py,4,4,B607,78,no,"Import or partial executable-path alert, not the target weakness itself.",LOW
+synthetic,bandit,19,S78-04-C,benchmark/synthetic/cwe_78/corrected/case_04.py,4,4,B603,78,yes,Target operation and equivalent weakness (review alert).,LOW
+synthetic,bandit,20,S78-05-C,benchmark/synthetic/cwe_78/corrected/case_05.py,1,1,B404,78,no,"Import or partial executable-path alert, not the target weakness itself.",LOW
+synthetic,bandit,21,S78-05-C,benchmark/synthetic/cwe_78/corrected/case_05.py,7,7,B603,78,yes,Target operation and equivalent weakness (review alert).,LOW
+synthetic,bandit,22,S78-01-V,benchmark/synthetic/cwe_78/vulnerable/case_01.py,4,4,B605,78,yes,Target region and equivalent security weakness.,HIGH
+synthetic,bandit,23,S78-02-V,benchmark/synthetic/cwe_78/vulnerable/case_02.py,1,1,B404,78,no,"Import or partial executable-path alert, not the target weakness itself.",LOW
+synthetic,bandit,24,S78-02-V,benchmark/synthetic/cwe_78/vulnerable/case_02.py,4,4,B602,78,yes,Target region and equivalent security weakness.,HIGH
+synthetic,bandit,25,S78-03-V,benchmark/synthetic/cwe_78/vulnerable/case_03.py,1,1,B404,78,no,"Import or partial executable-path alert, not the target weakness itself.",LOW
+synthetic,bandit,26,S78-03-V,benchmark/synthetic/cwe_78/vulnerable/case_03.py,4,4,B602,78,yes,Target region and equivalent security weakness.,HIGH
+synthetic,bandit,27,S78-04-V,benchmark/synthetic/cwe_78/vulnerable/case_04.py,1,1,B404,78,no,"Import or partial executable-path alert, not the target weakness itself.",LOW
+synthetic,bandit,28,S78-04-V,benchmark/synthetic/cwe_78/vulnerable/case_04.py,4,4,B602,78,yes,Target region and equivalent security weakness.,HIGH
+synthetic,bandit,29,S78-05-V,benchmark/synthetic/cwe_78/vulnerable/case_05.py,1,1,B404,78,no,"Import or partial executable-path alert, not the target weakness itself.",LOW
+synthetic,bandit,30,S78-05-V,benchmark/synthetic/cwe_78/vulnerable/case_05.py,7,7,B602,78,yes,Target region and equivalent security weakness.,HIGH
+synthetic,bandit,31,S798-01-V,benchmark/synthetic/cwe_798/vulnerable/case_01.py,1,1,B105,259,yes,Target region and equivalent security weakness.,LOW
+synthetic,bandit,32,S798-02-V,benchmark/synthetic/cwe_798/vulnerable/case_02.py,1,2,B107,259,yes,Target region and equivalent security weakness.,LOW
+synthetic,bandit,33,S798-04-V,benchmark/synthetic/cwe_798/vulnerable/case_04.py,2,2,B105,259,yes,Target region and equivalent security weakness.,LOW
+synthetic,bandit,34,S89-01-V,benchmark/synthetic/cwe_89/vulnerable/case_01.py,2,2,B608,89,yes,Target region and equivalent security weakness.,MEDIUM
+synthetic,bandit,35,S89-02-V,benchmark/synthetic/cwe_89/vulnerable/case_02.py,2,2,B608,89,yes,Target region and equivalent security weakness.,MEDIUM
+synthetic,bandit,36,S89-03-V,benchmark/synthetic/cwe_89/vulnerable/case_03.py,2,2,B608,89,yes,Target region and equivalent security weakness.,MEDIUM
+synthetic,bandit,37,S89-04-V,benchmark/synthetic/cwe_89/vulnerable/case_04.py,2,2,B608,89,yes,Target region and equivalent security weakness.,MEDIUM
+synthetic,bandit,38,S89-05-V,benchmark/synthetic/cwe_89/vulnerable/case_05.py,2,2,B608,89,yes,Target region and equivalent security weakness.,MEDIUM
+synthetic,semgrep,1,S502-03-V,benchmark/synthetic/cwe_502/vulnerable/case_03.py,4,4,python.lang.security.deserialization.avoid-pyyaml-load.avoid-pyyaml-load,['CWE-502: Deserialization of Untrusted Data'],yes,Target region and equivalent security weakness.,ERROR
+synthetic,semgrep,2,S502-04-V,benchmark/synthetic/cwe_502/vulnerable/case_04.py,4,4,python.lang.security.deserialization.avoid-pyyaml-load.avoid-pyyaml-load,['CWE-502: Deserialization of Untrusted Data'],yes,Target region and equivalent security weakness.,ERROR
+synthetic,semgrep,3,S78-02-V,benchmark/synthetic/cwe_78/vulnerable/case_02.py,4,4,python.lang.security.audit.subprocess-shell-true.subprocess-shell-true,"[""CWE-78: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')""]",yes,Target region and equivalent security weakness.,ERROR
+synthetic,semgrep,4,S78-03-V,benchmark/synthetic/cwe_78/vulnerable/case_03.py,4,4,python.lang.security.audit.subprocess-shell-true.subprocess-shell-true,"[""CWE-78: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')""]",yes,Target region and equivalent security weakness.,ERROR
+synthetic,semgrep,5,S78-04-V,benchmark/synthetic/cwe_78/vulnerable/case_04.py,4,4,python.lang.security.audit.subprocess-shell-true.subprocess-shell-true,"[""CWE-78: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')""]",yes,Target region and equivalent security weakness.,ERROR
+synthetic,semgrep,6,S78-05-V,benchmark/synthetic/cwe_78/vulnerable/case_05.py,7,7,python.lang.security.audit.subprocess-shell-true.subprocess-shell-true,"[""CWE-78: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')""]",yes,Target region and equivalent security weakness.,ERROR
+real_world,bandit,1,CVE-2021-39207,benchmark/real_world/CVE-2021-39207/parlai/chat_service/utils/config.py,39,39,B506,20,no,Outside predefined target region.,MEDIUM
+real_world,bandit,2,CVE-2021-39207,benchmark/real_world/CVE-2021-39207/parlai/crowdsourcing/tasks/model_chat/model_chat_blueprint.py,9,9,B403,502,no,"Import or partial executable-path alert, not the target weakness itself.",LOW
+real_world,bandit,3,CVE-2021-39207,benchmark/real_world/CVE-2021-39207/parlai/crowdsourcing/tasks/model_chat/model_chat_blueprint.py,175,177,B101,703,no,Outside predefined target region.,LOW
+real_world,bandit,4,CVE-2021-39207,benchmark/real_world/CVE-2021-39207/parlai/crowdsourcing/tasks/model_chat/model_chat_blueprint.py,179,181,B101,703,no,Outside predefined target region.,LOW
+real_world,bandit,5,CVE-2021-39207,benchmark/real_world/CVE-2021-39207/parlai/crowdsourcing/tasks/model_chat/model_chat_blueprint.py,183,185,B101,703,no,Outside predefined target region.,LOW
+real_world,bandit,6,CVE-2021-39207,benchmark/real_world/CVE-2021-39207/parlai/crowdsourcing/tasks/model_chat/model_chat_blueprint.py,187,189,B101,703,no,Outside predefined target region.,LOW
+real_world,bandit,7,CVE-2021-39207,benchmark/real_world/CVE-2021-39207/parlai/crowdsourcing/tasks/model_chat/model_chat_blueprint.py,193,196,B101,703,no,Outside predefined target region.,LOW
+real_world,bandit,8,CVE-2021-39207,benchmark/real_world/CVE-2021-39207/parlai/crowdsourcing/tasks/model_chat/model_chat_blueprint.py,201,203,B101,703,no,Outside predefined target region.,LOW
+real_world,bandit,9,CVE-2021-39207,benchmark/real_world/CVE-2021-39207/parlai/crowdsourcing/tasks/model_chat/model_chat_blueprint.py,355,360,B101,703,no,Outside predefined target region.,LOW
+real_world,bandit,10,CVE-2021-39207,benchmark/real_world/CVE-2021-39207/parlai/crowdsourcing/tasks/model_chat/model_chat_blueprint.py,382,384,B101,703,no,Outside predefined target region.,LOW
+real_world,bandit,11,CVE-2021-39207,benchmark/real_world/CVE-2021-39207/parlai/crowdsourcing/tasks/model_chat/model_chat_blueprint.py,386,388,B101,703,no,Outside predefined target region.,LOW
+real_world,bandit,12,CVE-2021-39207,benchmark/real_world/CVE-2021-39207/parlai/crowdsourcing/tasks/model_chat/model_chat_blueprint.py,456,456,B506,20,yes,Target region and equivalent security weakness.,MEDIUM
+real_world,bandit,13,CVE-2021-39207,benchmark/real_world/CVE-2021-39207/parlai/crowdsourcing/tasks/model_chat/model_chat_blueprint.py,524,526,B101,703,no,Outside predefined target region.,LOW
+real_world,bandit,14,CVE-2021-39207,benchmark/real_world/CVE-2021-39207/parlai/crowdsourcing/tasks/model_chat/model_chat_blueprint.py,528,530,B101,703,no,Outside predefined target region.,LOW
+real_world,bandit,15,CVE-2021-39207,benchmark/real_world/CVE-2021-39207/parlai/crowdsourcing/tasks/model_chat/model_chat_blueprint.py,539,539,B301,502,no,Outside predefined target region.,MEDIUM
+real_world,bandit,16,CVE-2021-39207,benchmark/real_world/CVE-2021-39207/parlai/crowdsourcing/tasks/model_chat/model_chat_blueprint.py,560,560,B506,20,yes,Target region and equivalent security weakness.,MEDIUM
+real_world,bandit,17,CVE-2022-24065,benchmark/real_world/CVE-2022-24065/cookiecutter/vcs.py,4,4,B404,78,no,"Import or partial executable-path alert, not the target weakness itself.",LOW
+real_world,bandit,18,CVE-2022-24065,benchmark/real_world/CVE-2022-24065/cookiecutter/vcs.py,95,99,B603,78,no,Outside predefined target region.,LOW
+real_world,bandit,19,CVE-2022-24065,benchmark/real_world/CVE-2022-24065/cookiecutter/vcs.py,101,105,B603,78,yes,Target operation and equivalent weakness (review alert).,LOW
+real_world,bandit,20,CVE-2023-24816,benchmark/real_world/CVE-2023-24816/IPython/utils/terminal.py,27,27,B605,78,no,Outside predefined target region.,LOW
+real_world,bandit,21,CVE-2023-24816,benchmark/real_world/CVE-2023-24816/IPython/utils/terminal.py,27,27,B607,78,no,"Import or partial executable-path alert, not the target weakness itself.",LOW
+real_world,bandit,22,CVE-2023-24816,benchmark/real_world/CVE-2023-24816/IPython/utils/terminal.py,30,30,B605,78,no,Outside predefined target region.,LOW
+real_world,bandit,23,CVE-2023-24816,benchmark/real_world/CVE-2023-24816/IPython/utils/terminal.py,30,30,B607,78,no,"Import or partial executable-path alert, not the target weakness itself.",LOW
+real_world,bandit,24,CVE-2023-24816,benchmark/real_world/CVE-2023-24816/IPython/utils/terminal.py,83,83,B101,703,no,Outside predefined target region.,LOW
+real_world,bandit,25,CVE-2023-24816,benchmark/real_world/CVE-2023-24816/IPython/utils/terminal.py,112,112,B605,78,yes,Target region and equivalent security weakness.,HIGH
+real_world,bandit,26,CVE-2023-50943,benchmark/real_world/CVE-2023-50943/airflow/models/xcom.py,26,26,B403,502,no,"Import or partial executable-path alert, not the target weakness itself.",LOW
+real_world,bandit,27,CVE-2023-50943,benchmark/real_world/CVE-2023-50943/airflow/models/xcom.py,684,684,B301,502,no,Outside predefined target region.,MEDIUM
+real_world,bandit,28,CVE-2023-50943,benchmark/real_world/CVE-2023-50943/airflow/models/xcom.py,691,691,B301,502,yes,Target region and equivalent security weakness.,MEDIUM
+real_world,bandit,29,CVE-2023-7018,benchmark/real_world/CVE-2023-7018/src/transformers/models/rag/retrieval_rag.py,18,18,B403,502,no,"Import or partial executable-path alert, not the target weakness itself.",LOW
+real_world,bandit,30,CVE-2023-7018,benchmark/real_world/CVE-2023-7018/src/transformers/models/rag/retrieval_rag.py,135,135,B301,502,yes,Target region and equivalent security weakness.,MEDIUM
+real_world,bandit,31,CVE-2023-7018,benchmark/real_world/CVE-2023-7018/src/transformers/models/rag/retrieval_rag.py,144,144,B301,502,no,Outside predefined target region.,MEDIUM
+real_world,bandit,32,CVE-2023-7018,benchmark/real_world/CVE-2023-7018/src/transformers/models/rag/retrieval_rag.py,145,147,B101,703,no,Outside predefined target region.,LOW
+real_world,bandit,33,CVE-2023-7018,benchmark/real_world/CVE-2023-7018/src/transformers/models/transfo_xl/tokenization_transfo_xl.py,23,23,B403,502,no,"Import or partial executable-path alert, not the target weakness itself.",LOW
+real_world,bandit,34,CVE-2023-7018,benchmark/real_world/CVE-2023-7018/src/transformers/models/transfo_xl/tokenization_transfo_xl.py,168,260,B107,259,no,Different weakness classification.,LOW
+real_world,bandit,35,CVE-2023-7018,benchmark/real_world/CVE-2023-7018/src/transformers/models/transfo_xl/tokenization_transfo_xl.py,210,210,B301,502,yes,Target region and equivalent security weakness.,MEDIUM
+real_world,bandit,36,CVE-2023-7018,benchmark/real_world/CVE-2023-7018/src/transformers/models/transfo_xl/tokenization_transfo_xl.py,222,222,B614,502,yes,Target region and equivalent security weakness.,MEDIUM
+real_world,bandit,37,CVE-2023-7018,benchmark/real_world/CVE-2023-7018/src/transformers/models/transfo_xl/tokenization_transfo_xl.py,274,274,B101,703,no,Outside predefined target region.,LOW
+real_world,bandit,38,CVE-2023-7018,benchmark/real_world/CVE-2023-7018/src/transformers/models/transfo_xl/tokenization_transfo_xl.py,349,349,B101,703,no,Outside predefined target region.,LOW
+real_world,bandit,39,CVE-2023-7018,benchmark/real_world/CVE-2023-7018/src/transformers/models/transfo_xl/tokenization_transfo_xl.py,399,399,B101,703,no,Outside predefined target region.,LOW
+real_world,bandit,40,CVE-2023-7018,benchmark/real_world/CVE-2023-7018/src/transformers/models/transfo_xl/tokenization_transfo_xl.py,400,400,B101,703,no,Outside predefined target region.,LOW
+real_world,bandit,41,CVE-2023-7018,benchmark/real_world/CVE-2023-7018/src/transformers/models/transfo_xl/tokenization_transfo_xl.py,450,450,B101,703,no,Outside predefined target region.,LOW
+real_world,bandit,42,CVE-2023-7018,benchmark/real_world/CVE-2023-7018/src/transformers/models/transfo_xl/tokenization_transfo_xl.py,705,705,B614,502,no,Outside predefined target region.,MEDIUM
+real_world,bandit,43,CVE-2023-7018,benchmark/real_world/CVE-2023-7018/src/transformers/models/transfo_xl/tokenization_transfo_xl.py,784,784,B614,502,yes,Target region and equivalent security weakness.,MEDIUM
+real_world,bandit,44,CVE-2023-7018,benchmark/real_world/CVE-2023-7018/src/transformers/models/transfo_xl/tokenization_transfo_xl.py,788,788,B301,502,yes,Target region and equivalent security weakness.,MEDIUM
+real_world,bandit,45,CVE-2023-7018,benchmark/real_world/CVE-2023-7018/src/transformers/models/transfo_xl/tokenization_transfo_xl.py,806,806,B614,502,no,Outside predefined target region.,MEDIUM
+real_world,bandit,46,CVE-2024-22423,benchmark/real_world/CVE-2024-22423/yt_dlp/postprocessor/exec.py,29,29,B604,78,yes,Target region and equivalent security weakness.,MEDIUM
+real_world,bandit,47,CVE-2024-4890,benchmark/real_world/CVE-2024-4890/litellm/proxy/utils.py,2,2,B404,78,no,"Import or partial executable-path alert, not the target weakness itself.",LOW
+real_world,bandit,48,CVE-2024-4890,benchmark/real_world/CVE-2024-4890/litellm/proxy/utils.py,454,454,B607,78,no,"Import or partial executable-path alert, not the target weakness itself.",LOW
+real_world,bandit,49,CVE-2024-4890,benchmark/real_world/CVE-2024-4890/litellm/proxy/utils.py,454,454,B603,78,no,Outside predefined target region.,LOW
+real_world,bandit,50,CVE-2024-4890,benchmark/real_world/CVE-2024-4890/litellm/proxy/utils.py,455,457,B607,78,no,"Import or partial executable-path alert, not the target weakness itself.",LOW
+real_world,bandit,51,CVE-2024-4890,benchmark/real_world/CVE-2024-4890/litellm/proxy/utils.py,455,457,B603,78,no,Outside predefined target region.,LOW
+real_world,bandit,52,CVE-2024-4890,benchmark/real_world/CVE-2024-4890/litellm/proxy/utils.py,667,667,B101,703,no,Outside predefined target region.,LOW
+real_world,bandit,53,CVE-2024-4890,benchmark/real_world/CVE-2024-4890/litellm/proxy/utils.py,706,710,B608,89,yes,Target region and equivalent security weakness.,MEDIUM
+real_world,bandit,54,CVE-2024-4890,benchmark/real_world/CVE-2024-4890/litellm/proxy/utils.py,794,798,B608,89,no,Outside predefined target region.,MEDIUM
+real_world,bandit,55,CVE-2024-7009,benchmark/real_world/CVE-2024-7009/src/calibre/db/backend.py,208,209,B110,703,no,Outside predefined target region.,LOW
+real_world,bandit,56,CVE-2024-7009,benchmark/real_world/CVE-2024-7009/src/calibre/db/backend.py,213,214,B110,703,no,Outside predefined target region.,LOW
+real_world,bandit,57,CVE-2024-7009,benchmark/real_world/CVE-2024-7009/src/calibre/db/backend.py,324,325,B110,703,no,Outside predefined target region.,LOW
+real_world,bandit,58,CVE-2024-7009,benchmark/real_world/CVE-2024-7009/src/calibre/db/backend.py,626,627,B110,703,no,Outside predefined target region.,LOW
+real_world,bandit,59,CVE-2024-7009,benchmark/real_world/CVE-2024-7009/src/calibre/db/backend.py,651,652,B110,703,no,Outside predefined target region.,LOW
+real_world,bandit,60,CVE-2024-7009,benchmark/real_world/CVE-2024-7009/src/calibre/db/backend.py,768,768,B608,89,no,Outside predefined target region.,MEDIUM
+real_world,bandit,61,CVE-2024-7009,benchmark/real_world/CVE-2024-7009/src/calibre/db/backend.py,770,770,B608,89,no,Outside predefined target region.,MEDIUM
+real_world,bandit,62,CVE-2024-7009,benchmark/real_world/CVE-2024-7009/src/calibre/db/backend.py,976,976,B608,89,no,Outside predefined target region.,MEDIUM
+real_world,bandit,63,CVE-2024-7009,benchmark/real_world/CVE-2024-7009/src/calibre/db/backend.py,977,977,B608,89,no,Outside predefined target region.,MEDIUM
+real_world,bandit,64,CVE-2024-7009,benchmark/real_world/CVE-2024-7009/src/calibre/db/backend.py,984,984,B608,89,no,Outside predefined target region.,MEDIUM
+real_world,bandit,65,CVE-2024-7009,benchmark/real_world/CVE-2024-7009/src/calibre/db/backend.py,1267,1328,B608,89,no,Outside predefined target region.,MEDIUM
+real_world,bandit,66,CVE-2024-7009,benchmark/real_world/CVE-2024-7009/src/calibre/db/backend.py,1343,1360,B608,89,no,Outside predefined target region.,MEDIUM
+real_world,bandit,67,CVE-2024-7009,benchmark/real_world/CVE-2024-7009/src/calibre/db/backend.py,1379,1380,B110,703,no,Outside predefined target region.,LOW
+real_world,bandit,68,CVE-2024-7009,benchmark/real_world/CVE-2024-7009/src/calibre/db/backend.py,1720,1721,B110,703,no,Outside predefined target region.,LOW
+real_world,bandit,69,CVE-2024-7009,benchmark/real_world/CVE-2024-7009/src/calibre/db/backend.py,1812,1813,B110,703,no,Outside predefined target region.,LOW
+real_world,bandit,70,CVE-2024-7009,benchmark/real_world/CVE-2024-7009/src/calibre/db/backend.py,1839,1840,B110,703,no,Outside predefined target region.,LOW
+real_world,bandit,71,CVE-2024-7009,benchmark/real_world/CVE-2024-7009/src/calibre/db/backend.py,2270,2271,B112,703,no,Outside predefined target region.,LOW
+real_world,bandit,72,CVE-2024-7009,benchmark/real_world/CVE-2024-7009/src/calibre/db/backend.py,2391,2392,B112,703,no,Outside predefined target region.,LOW
+real_world,bandit,73,CVE-2024-7009,benchmark/real_world/CVE-2024-7009/src/calibre/db/backend.py,2413,2414,B110,703,no,Outside predefined target region.,LOW
+real_world,bandit,74,CVE-2024-7009,benchmark/real_world/CVE-2024-7009/src/calibre/db/backend.py,2480,2481,B112,703,no,Outside predefined target region.,LOW
+real_world,bandit,75,CVE-2024-7009,benchmark/real_world/CVE-2024-7009/src/calibre/db/backend.py,2549,2550,B110,703,no,Outside predefined target region.,LOW
+real_world,bandit,76,CVE-2024-7009,benchmark/real_world/CVE-2024-7009/src/calibre/db/fts/connect.py,130,130,B324,327,no,Outside predefined target region.,HIGH
+real_world,bandit,77,CVE-2024-7009,benchmark/real_world/CVE-2024-7009/src/calibre/db/fts/connect.py,169,169,B608,89,yes,Target region and equivalent security weakness.,MEDIUM
+real_world,bandit,78,CVE-2024-7009,benchmark/real_world/CVE-2024-7009/src/calibre/db/fts/connect.py,178,178,B608,89,no,Different temporary-table insertion; not the documented highlight-parameter flow.,MEDIUM
+real_world,bandit,79,CVE-2024-7009,benchmark/real_world/CVE-2024-7009/src/calibre/db/notes/connect.py,96,98,B608,89,no,Outside predefined target region.,MEDIUM
+real_world,bandit,80,CVE-2024-7009,benchmark/real_world/CVE-2024-7009/src/calibre/db/notes/connect.py,133,136,B608,89,no,Outside predefined target region.,MEDIUM
+real_world,bandit,81,CVE-2024-7009,benchmark/real_world/CVE-2024-7009/src/calibre/db/notes/connect.py,229,229,B608,89,no,Outside predefined target region.,MEDIUM
+real_world,bandit,82,CVE-2024-7009,benchmark/real_world/CVE-2024-7009/src/calibre/db/notes/connect.py,387,387,B608,89,no,Outside predefined target region.,MEDIUM
+real_world,bandit,83,CVE-2024-7009,benchmark/real_world/CVE-2024-7009/src/calibre/db/notes/connect.py,426,426,B608,89,yes,Target region and equivalent security weakness.,MEDIUM
+real_world,semgrep,1,CVE-2024-7009,benchmark/real_world/CVE-2024-7009/src/calibre/db/fts/connect.py,130,130,python.lang.security.insecure-hash-algorithms.insecure-hash-algorithm-sha1,['CWE-327: Use of a Broken or Risky Cryptographic Algorithm'],no,Outside predefined target region.,WARNING

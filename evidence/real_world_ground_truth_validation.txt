@@ -1,6 +1,0 @@
-Ground truth draft created: ground_truth/real_world_ground_truth.csv
-Unique CVE cases: 10
-Location records: 37
-Cases by CWE: {'CWE-502': 3, 'CWE-78': 3, 'CWE-89': 4}
-File and line range validation: PASSED
-Human review: PENDING

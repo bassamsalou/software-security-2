@@ -1,0 +1,174 @@
+[
+  {
+    "id": "CVE-2023-7018",
+    "cwe": 502,
+    "repo": "huggingface/transformers",
+    "tag_candidates": [
+      "v4.35.2"
+    ],
+    "advisory": "https://github.com/advisories/GHSA-v68g-wm8c-6x7j",
+    "targets": {
+      "src/transformers/models/rag/retrieval_rag.py": [
+        "LegacyIndex._load_passages"
+      ],
+      "src/transformers/models/transfo_xl/tokenization_transfo_xl.py": [
+        "TransfoXLTokenizer.__init__",
+        "TransfoXLCorpus.get_lm_corpus"
+      ]
+    },
+    "dataset_version": "prior to 4.36",
+    "dataset_path_mapping": {
+      "src/transformers/models/deprecated/transfo_xl/tokenization_transfo_xl.py": "src/transformers/models/transfo_xl/tokenization_transfo_xl.py"
+    }
+  },
+  {
+    "id": "CVE-2024-22423",
+    "cwe": 78,
+    "repo": "yt-dlp/yt-dlp",
+    "tag_candidates": [
+      "2024.03.10"
+    ],
+    "advisory": "https://github.com/advisories/GHSA-hjq6-52gw-2g7p",
+    "targets": {
+      "yt_dlp/postprocessor/exec.py": [
+        "ExecPP.run"
+      ]
+    },
+    "dataset_version": "yt-dlp version 2024.04.09 fixes this issue"
+  },
+  {
+    "id": "CVE-2022-28347",
+    "cwe": 89,
+    "repo": "django/django",
+    "tag_candidates": [
+      "4.0.3"
+    ],
+    "advisory": "https://docs.djangoproject.com/en/4.0/releases/4.0.4/",
+    "targets": {
+      "django/db/backends/postgresql/operations.py": [
+        "explain_query_prefix"
+      ]
+    },
+    "dataset_version": "Django 2.2 before 2.2.28, 3.2 before 3.2.13, and 4.0 before 4.0.4"
+  },
+  {
+    "id": "CVE-2023-50943",
+    "cwe": 502,
+    "repo": "apache/airflow",
+    "tag_candidates": [
+      "2.8.0"
+    ],
+    "advisory": "https://airflow.apache.org/security/cve-2023-50943/",
+    "targets": {
+      "airflow/models/xcom.py": [
+        "BaseXCom._deserialize_value"
+      ]
+    },
+    "dataset_version": "versions before 2.8.1"
+  },
+  {
+    "id": "CVE-2022-24065",
+    "cwe": 78,
+    "repo": "cookiecutter/cookiecutter",
+    "tag_candidates": [
+      "2.1.0",
+      "v2.1.0"
+    ],
+    "advisory": "https://github.com/advisories/GHSA-f4q6-9qm4-h8j4",
+    "targets": {
+      "cookiecutter/vcs.py": [
+        "clone"
+      ]
+    },
+    "dataset_version": "before 2.1.1"
+  },
+  {
+    "id": "CVE-2024-7009",
+    "cwe": 89,
+    "repo": "kovidgoyal/calibre",
+    "tag_candidates": [
+      "v7.15.0"
+    ],
+    "advisory": "https://osv.dev/vulnerability/CVE-2024-7009",
+    "targets": {
+      "src/calibre/db/backend.py": [
+        "DB.search_annotations"
+      ],
+      "src/calibre/db/fts/connect.py": [
+        "FTS.search"
+      ],
+      "src/calibre/db/notes/connect.py": [
+        "Notes.search"
+      ]
+    },
+    "dataset_version": "Calibre <= 7.15.0"
+  },
+  {
+    "id": "CVE-2024-37058",
+    "cwe": 502,
+    "repo": "mlflow/mlflow",
+    "tag_candidates": [
+      "v2.12.2"
+    ],
+    "advisory": "https://nvd.nist.gov/vuln/detail/CVE-2024-37058",
+    "targets": {
+      "mlflow/langchain/utils.py": [
+        "_load_from_pickle"
+      ]
+    },
+    "dataset_version": "version 2.5.0 or newer"
+  },
+  {
+    "id": "CVE-2023-24816",
+    "cwe": 78,
+    "repo": "ipython/ipython",
+    "tag_candidates": [
+      "8.9.0",
+      "rel-8.9.0"
+    ],
+    "advisory": "https://github.com/advisories/GHSA-29gw-9793-fvw7",
+    "targets": {
+      "IPython/utils/terminal.py": [
+        ""
+      ]
+    },
+    "dataset_version": "Versions prior to 8.1.0"
+  },
+  {
+    "id": "CVE-2024-4890",
+    "cwe": 89,
+    "repo": "BerriAI/litellm",
+    "tag_candidates": [
+      "v1.27.14",
+      "1.27.14",
+      "v1.27.14-stable"
+    ],
+    "advisory": "https://advisories.gitlab.com/pypi/litellm/CVE-2024-4890/",
+    "targets": {
+      "litellm/proxy/utils.py": [
+        "PrismaClient:get_data"
+      ]
+    },
+    "dataset_version": "The affected version is 1.27.14"
+  },
+  {
+    "id": "CVE-2021-39207",
+    "cwe": 502,
+    "repo": "facebookresearch/ParlAI",
+    "tag_candidates": [
+      "v1.0.0",
+      "1.0.0"
+    ],
+    "advisory": "https://nvd.nist.gov/vuln/detail/CVE-2021-39207",
+    "targets": {
+      "parlai/crowdsourcing/tasks/model_chat/model_chat_blueprint.py": [
+        "ModelChatBlueprint._get_shared_models",
+        "ModelImageChatBlueprint._get_shared_models"
+      ],
+      "parlai/chat_service/utils/config.py": [
+        "parse_configuration_file"
+      ]
+    },
+    "dataset_version": "< 1.1.0\u00a0"
+  }
+]

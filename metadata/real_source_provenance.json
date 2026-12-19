@@ -1,0 +1,228 @@
+[
+  {
+    "id": "CVE-2024-22423",
+    "cwe": 78,
+    "repo": "yt-dlp/yt-dlp",
+    "tag_candidates": [
+      "2024.03.10"
+    ],
+    "advisory": "https://github.com/advisories/GHSA-hjq6-52gw-2g7p",
+    "targets": {
+      "yt_dlp/postprocessor/exec.py": [
+        "ExecPP.run"
+      ]
+    },
+    "dataset_version": "yt-dlp version 2024.04.09 fixes this issue",
+    "tag": "2024.03.10",
+    "source_hashes": {
+      "yt_dlp/postprocessor/exec.py": "dd070bef54ed99adb908456b450438ffebddf76b38033bbf8b4b2ebb012495c9"
+    },
+    "license_path": "LICENSE"
+  },
+  {
+    "id": "CVE-2022-28347",
+    "cwe": 89,
+    "repo": "django/django",
+    "tag_candidates": [
+      "4.0.3"
+    ],
+    "advisory": "https://docs.djangoproject.com/en/4.0/releases/4.0.4/",
+    "targets": {
+      "django/db/backends/postgresql/operations.py": [
+        "explain_query_prefix"
+      ]
+    },
+    "dataset_version": "Django 2.2 before 2.2.28, 3.2 before 3.2.13, and 4.0 before 4.0.4",
+    "tag": "4.0.3",
+    "source_hashes": {
+      "django/db/backends/postgresql/operations.py": "5f48fa904b601bbb89511c27a3b54e63316dfbe820ab08b8441bde31b0afb988"
+    },
+    "license_path": "LICENSE"
+  },
+  {
+    "id": "CVE-2023-50943",
+    "cwe": 502,
+    "repo": "apache/airflow",
+    "tag_candidates": [
+      "2.8.0"
+    ],
+    "advisory": "https://airflow.apache.org/security/cve-2023-50943/",
+    "targets": {
+      "airflow/models/xcom.py": [
+        "BaseXCom._deserialize_value"
+      ]
+    },
+    "dataset_version": "versions before 2.8.1",
+    "tag": "2.8.0",
+    "source_hashes": {
+      "airflow/models/xcom.py": "c5ebce326cb866850d8b6a974732ba4a384397a5a901a6277f69134084de9dbf"
+    },
+    "license_path": "LICENSE"
+  },
+  {
+    "id": "CVE-2022-24065",
+    "cwe": 78,
+    "repo": "cookiecutter/cookiecutter",
+    "tag_candidates": [
+      "2.1.0",
+      "v2.1.0"
+    ],
+    "advisory": "https://github.com/advisories/GHSA-f4q6-9qm4-h8j4",
+    "targets": {
+      "cookiecutter/vcs.py": [
+        "clone"
+      ]
+    },
+    "dataset_version": "before 2.1.1",
+    "tag": "2.1.0",
+    "source_hashes": {
+      "cookiecutter/vcs.py": "d4c09d4686eb6baaed2d548bb663bd083e481cde1e007965773d1e7b8bbb237b"
+    },
+    "license_path": "LICENSE"
+  },
+  {
+    "id": "CVE-2024-7009",
+    "cwe": 89,
+    "repo": "kovidgoyal/calibre",
+    "tag_candidates": [
+      "v7.15.0"
+    ],
+    "advisory": "https://osv.dev/vulnerability/CVE-2024-7009",
+    "targets": {
+      "src/calibre/db/backend.py": [
+        "DB.search_annotations"
+      ],
+      "src/calibre/db/fts/connect.py": [
+        "FTS.search"
+      ],
+      "src/calibre/db/notes/connect.py": [
+        "Notes.search"
+      ]
+    },
+    "dataset_version": "Calibre <= 7.15.0",
+    "tag": "v7.15.0",
+    "source_hashes": {
+      "src/calibre/db/backend.py": "5932f30dafd8be000d870d213e0ddb3f66f89dfa3ffd6bf220b915c9bf6a4d6f",
+      "src/calibre/db/fts/connect.py": "72a14c11d7a51be994c4b2706cc24312eb3d1ecf7a83d4a383d4a13a5ff729ac",
+      "src/calibre/db/notes/connect.py": "bccf3c9edf95e5f17620b8badb150dd02b39312c5745e5e1160b882823838190"
+    },
+    "license_path": "LICENSE"
+  },
+  {
+    "id": "CVE-2024-37058",
+    "cwe": 502,
+    "repo": "mlflow/mlflow",
+    "tag_candidates": [
+      "v2.12.2"
+    ],
+    "advisory": "https://nvd.nist.gov/vuln/detail/CVE-2024-37058",
+    "targets": {
+      "mlflow/langchain/utils.py": [
+        "_load_from_pickle"
+      ]
+    },
+    "dataset_version": "version 2.5.0 or newer",
+    "tag": "v2.12.2",
+    "source_hashes": {
+      "mlflow/langchain/utils.py": "32b0ee7b56963ab9543145c01665611262b6012cd9210538244847318a2496a8"
+    },
+    "license_path": "LICENSE.txt"
+  },
+  {
+    "id": "CVE-2023-24816",
+    "cwe": 78,
+    "repo": "ipython/ipython",
+    "tag_candidates": [
+      "8.9.0",
+      "rel-8.9.0"
+    ],
+    "advisory": "https://github.com/advisories/GHSA-29gw-9793-fvw7",
+    "targets": {
+      "IPython/utils/terminal.py": [
+        ""
+      ]
+    },
+    "dataset_version": "Versions prior to 8.1.0",
+    "tag": "8.9.0",
+    "source_hashes": {
+      "IPython/utils/terminal.py": "e6cbc0aee3fbf65389a94c913200a008370290a8f09b922f4b4216a0b094f4a7"
+    },
+    "license_path": "LICENSE"
+  },
+  {
+    "id": "CVE-2024-4890",
+    "cwe": 89,
+    "repo": "BerriAI/litellm",
+    "tag_candidates": [
+      "v1.27.14",
+      "1.27.14",
+      "v1.27.14-stable"
+    ],
+    "advisory": "https://advisories.gitlab.com/pypi/litellm/CVE-2024-4890/",
+    "targets": {
+      "litellm/proxy/utils.py": [
+        "PrismaClient:get_data"
+      ]
+    },
+    "dataset_version": "The affected version is 1.27.14",
+    "tag": "v1.27.14",
+    "source_hashes": {
+      "litellm/proxy/utils.py": "60da985aa52198262526c5daea1ab173fd6f0fd44e5952a47921cab6c716943d"
+    },
+    "license_path": "LICENSE"
+  },
+  {
+    "id": "CVE-2021-39207",
+    "cwe": 502,
+    "repo": "facebookresearch/ParlAI",
+    "tag_candidates": [
+      "v1.0.0",
+      "1.0.0"
+    ],
+    "advisory": "https://nvd.nist.gov/vuln/detail/CVE-2021-39207",
+    "targets": {
+      "parlai/crowdsourcing/tasks/model_chat/model_chat_blueprint.py": [
+        "ModelChatBlueprint._get_shared_models",
+        "ModelImageChatBlueprint._get_shared_models"
+      ],
+      "parlai/chat_service/utils/config.py": [
+        "parse_configuration_file"
+      ]
+    },
+    "dataset_version": "< 1.1.0\u00a0",
+    "tag": "v1.0.0",
+    "source_hashes": {
+      "parlai/crowdsourcing/tasks/model_chat/model_chat_blueprint.py": "5430a87b975b8bec3448786ff9f45e6a65b79323c1f8c4bf8861b248f6b5ef24",
+      "parlai/chat_service/utils/config.py": "9c93add203c655568b528d7e99558618dc02e2833f36728474446e4e84f4d7e1"
+    },
+    "license_path": "LICENSE"
+  },
+  {
+    "id": "CVE-2023-7018",
+    "cwe": 502,
+    "repo": "huggingface/transformers",
+    "tag_candidates": [
+      "v4.35.2"
+    ],
+    "advisory": "https://github.com/advisories/GHSA-v68g-wm8c-6x7j",
+    "targets": {
+      "src/transformers/models/rag/retrieval_rag.py": [
+        "LegacyIndex._load_passages"
+      ],
+      "src/transformers/models/transfo_xl/tokenization_transfo_xl.py": [
+        "TransfoXLTokenizer.__init__",
+        "TransfoXLCorpus.get_lm_corpus"
+      ]
+    },
+    "dataset_version": "prior to 4.36",
+    "dataset_path_mapping": {
+      "src/transformers/models/deprecated/transfo_xl/tokenization_transfo_xl.py": "src/transformers/models/transfo_xl/tokenization_transfo_xl.py"
+    },
+    "tag": "v4.35.2",
+    "license_path": "LICENSE",
+    "source_hashes": {
+      "src/transformers/models/rag/retrieval_rag.py": "ae7c5f9a4543e05c58c900cd0b978f6960493db4c4fad98704e35fd176c2bd3d",
+      "src/transformers/models/transfo_xl/tokenization_transfo_xl.py": "32a73c45c56dc95d35eeff38d79a235a3b2648faf36bad54fdf7040ab5ea7593"
+    }
+  }
+]

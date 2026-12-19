@@ -1,0 +1,13 @@
+test_credentials (__main__.CorrectedTests.test_credentials) ... ok
+test_deserialization (__main__.CorrectedTests.test_deserialization) ... ok
+test_processes (__main__.CorrectedTests.test_processes) ... ordinary label
+ordinary label
+ordinary label
+ordinary label
+ok
+test_sql (__main__.CorrectedTests.test_sql) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.031s
+
+OK

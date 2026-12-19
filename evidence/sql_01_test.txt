@@ -1,8 +1,0 @@
-test_corrected_apostrophe (test_sql_01.TestSQL01.test_corrected_apostrophe) ... ok
-test_normal_input (test_sql_01.TestSQL01.test_normal_input) ... ok
-test_vulnerable_apostrophe (test_sql_01.TestSQL01.test_vulnerable_apostrophe) ... ok
-
-----------------------------------------------------------------------
-Ran 3 tests in 0.143s
-
-OK

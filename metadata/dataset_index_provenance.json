@@ -1,0 +1,7 @@
+{
+  "url": "https://raw.githubusercontent.com/Victor725/PySASTBench/main/RealworldDataset.csv",
+  "sha256": "06ae70387ba9eaf6696409fc7ee7d08a387b7e14ed4524130cfc6eccb4ccefd4",
+  "rows": 108,
+  "retrieved": "2026-12-19",
+  "note": "Detection-outcome columns omitted from the distributed selection index."
+}
