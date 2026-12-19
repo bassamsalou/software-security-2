@@ -1,0 +1,5 @@
+CVE-2022-34265
+Changed Python files: 3
+CHANGED: django/db/backends/base/operations.py
+CHANGED: django/db/models/functions/datetime.py
+CHANGED: tests/db_functions/datetime/test_extract_trunc.py

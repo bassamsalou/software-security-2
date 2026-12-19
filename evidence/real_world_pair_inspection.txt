@@ -1,0 +1,58 @@
+
+===== CVE-2019-1010259 =====
+Target: salt/modules/mysql.py
+Changed: True
+
+===== CVE-2020-11010 =====
+Target: tortoise/backends/mysql/executor.py
+Changed: True
+Target: tortoise/filters.py
+Changed: True
+
+===== CVE-2022-28347 =====
+Target: django/db/backends/postgresql/operations.py
+Changed: True
+
+===== CVE-2022-34265 =====
+Target: django/db/backends/base/operations.py
+Changed: True
+Target: django/db/backends/mysql/operations.py
+Changed: False
+Target: django/db/backends/oracle/operations.py
+Changed: False
+Target: django/db/backends/postgresql/operations.py
+Changed: False
+Target: django/db/backends/sqlite3/operations.py
+Changed: False
+Target: django/db/models/functions/datetime.py
+Changed: True
+
+===== CVE-2017-16667 =====
+Target: qt4/plugins/notifyplugin.py
+Changed: True
+
+===== CVE-2021-21386 =====
+Target: apkleaks/apkleaks.py
+Changed: True
+
+===== CVE-2021-31607 =====
+Target: salt/modules/snapper.py
+Changed: True
+
+===== CVE-2012-4406 =====
+Target: swift/common/memcached.py
+Changed: True
+
+===== CVE-2017-10803 =====
+Target: addons/anonymization/wizard/anonymize_wizard.py
+Changed: True
+
+===== CVE-2021-39207 =====
+Target: parlai/chat_service/utils/config.py
+Changed: True
+Target: parlai/crowdsourcing/tasks/model_chat/model_chat_blueprint.py
+Changed: True
+
+CVEs inspected: 10
+File pairs inspected: 17
+Review directory: /home/amin0030/.cache/pysastbench/review
