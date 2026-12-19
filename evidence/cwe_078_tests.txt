@@ -1,0 +1,9 @@
+test_corrected_apostrophe (test_cmd.TestCommandInjectionCases.test_corrected_apostrophe) ... ok
+test_corrected_option_like_input (test_cmd.TestCommandInjectionCases.test_corrected_option_like_input) ... ok
+test_corrected_spaces (test_cmd.TestCommandInjectionCases.test_corrected_spaces) ... ok
+test_normal_input (test_cmd.TestCommandInjectionCases.test_normal_input) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.417s
+
+OK
