@@ -20,6 +20,8 @@ pipeline {
         stage('Environment Setup') {
             steps {
                 sh '''
+                    export PATH="$HOME/.local/bin:$PATH"
+
                     python3.12 --version
                     python3.12 -m venv .venv
                     . .venv/bin/activate
